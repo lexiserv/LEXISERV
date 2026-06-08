@@ -1,0 +1,7 @@
+# LexiServ robots.txt
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+Sitemap: https://lexiserv.com/sitemap.xml

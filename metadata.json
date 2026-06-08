@@ -1,0 +1,6 @@
+{
+  "name": "LEXISERV",
+  "description": "Premium documentation, registrations, and compliance platform. Simplifying LLP, Trademark, FSSAI, MSME, and NRI legal workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
